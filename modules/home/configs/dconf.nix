@@ -199,6 +199,17 @@ in
                 id = "effect_liquid_glass_refraction";
                 params = mkDict {
                   tint = mkInt32 0;
+                  strength = mkInt32 1;
+                  blur_radius = mkInt32 16;
+                  edge_size = mkInt32 32;
+                  rim_width = mkInt32 5;
+                  reach = mkInt32 0;
+                  falloff = 1.25;
+                  refraction_style = mkInt32 0;
+                  fresnel_angle = mkInt32 0;
+                  fresnel_width = 1.5;
+                  fresnel_two_sided = true;
+                  backdrop_zoom = 1.05;
                 };
               }
               {
@@ -260,6 +271,8 @@ in
       };
 
       "org/gnome/shell/extensions/blur-my-shell/popup" = {
+        blur-behind-dialogs = false;
+        screenshot-corner-radius = mkInt32 36;
         pipeline = "pipeline_liquid_glass";
         pipeline-auto-mode = false;
         pipeline-dark = "pipeline_default";
