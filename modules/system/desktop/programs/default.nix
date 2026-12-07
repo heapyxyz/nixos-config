@@ -6,7 +6,6 @@
     ./gnome.nix
     ./obs-studio.nix
     ./overlays.nix
-    ./starship.nix
     ./steam.nix
   ];
 

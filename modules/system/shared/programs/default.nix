@@ -3,6 +3,7 @@
 {
   imports = [
     ./nix-ld.nix
+    ./starship.nix
     ./zsh.nix
   ];
 
