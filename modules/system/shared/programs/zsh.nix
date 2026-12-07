@@ -9,8 +9,9 @@
 
     shellAliases = {
       ff = "fastfetch";
-      rebuild = "sudo nixos-rebuild switch --flake ${flake-dir}#${hostname}";
-      rebuild-boot = "sudo nixos-rebuild boot --flake ${flake-dir}#${hostname}";
+      rebuild = "nixos-rebuild switch --flake ${flake-dir}#${hostname} --sudo";
+      rebuild-boot = "nixos-rebuild boot --flake ${flake-dir}#${hostname} --sudo";
+      rebuild-server = "nixos-rebuild switch --flake ${flake-dir}#home-server --target-host "; # after space put host, eg. root@127.0.0.1
       cleanup = "sudo nix-collect-garbage -d";
       optimize = "nix-store --optimise";
       update = "cd ${flake-dir}; nix flake update; cd -";
