@@ -2,10 +2,7 @@
 
 {
   imports = [
-    ./fonts.nix
-    ./gnome.nix
     ./obs-studio.nix
-    ./overlays.nix
     ./steam.nix
   ];
 
