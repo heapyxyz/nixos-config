@@ -2,6 +2,8 @@
 
 {
   imports = [
+    ./ssh.nix
+
     ../shared
   ];
 }

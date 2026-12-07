@@ -57,10 +57,6 @@
       nixosConfigurations = {
         laptop = mkHost "laptop";
         pc = mkHost "pc";
-
-        # todo: install nixos on home server and copy hardware-configuration.nix
-        # todo: finish ./modules/system/server/
-        # todo: use different home-manager configuration (not ./modules/home/) or not use it at all (?)
         home-server = mkHost "home-server";
       };
     };
