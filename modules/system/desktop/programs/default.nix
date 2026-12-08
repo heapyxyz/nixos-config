@@ -34,6 +34,7 @@
     # nix stuff
     nixd
     nixfmt
+    sops
 
     # other
     mangohud

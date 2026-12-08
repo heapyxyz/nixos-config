@@ -1,6 +1,13 @@
 {
   description = "NixOS config flake";
 
+  nixConfig = {
+    extra-substituters = [ "https://playit-nixos-module.cachix.org" ];
+    extra-trusted-public-keys = [
+      "playit-nixos-module.cachix.org-1:22hBXWXBbd/7o1cOnh+p0hpFUVk9lPdRLX3p5YSfRz4="
+    ];
+  };
+
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
@@ -13,14 +20,17 @@
       url = "github:heapyxyz/nix-additional";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    sops-nix = {
+      url = "github:Mic92/sops-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    playit-nixos-module.url = "github:pedorich-n/playit-nixos-module";
   };
 
   outputs =
-    {
-      self,
-      nixpkgs,
-      ...
-    }@inputs:
+    { nixpkgs, ... }@inputs:
     let
       flake-dir = "/etc/nixos";
       username = "heapy";
@@ -50,6 +60,8 @@
             (./hosts + "/${hostname}/configuration.nix")
             inputs.home-manager.nixosModules.default
             inputs.nix-additional.nixosModules.default
+            inputs.sops-nix.nixosModules.default
+            inputs.playit-nixos-module.nixosModules.default
           ];
         };
     in
