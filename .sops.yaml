@@ -1,7 +1,7 @@
 keys:
   - &users:
     - &heapy_pc age1x6c9fnpva5dd8z52juj9qtm5cvekxckveqaqn48srxdvlxgu7gmq4wlfn7
-    # - &heapy_laptop ...
+    - &heapy_laptop age1c5vfqs07y67kez08umyr6s89mal74857p92uxjx70ndtygf083jq7ugzss
   - &hosts:
     - &home_server age1q0d9fxsela34djlyrsfarcvmuyxmd79jshwfp7nkdnp6fxtanapsu6uw8m
 creation_rules:
@@ -9,5 +9,5 @@ creation_rules:
     key_groups:
       - age:
           - *heapy_pc
-          # - *heapy_laptop
+          - *heapy_laptop
           - *home_server
