@@ -2,10 +2,9 @@
 
 {
   imports = [
-    ./immich.nix
-    ./playit.nix
+    ./services
+
     ./sops.nix
-    ./ssh.nix
     ./users.nix
 
     ../shared

@@ -23,6 +23,4 @@
     wget
     zip
   ];
-
-  services.cloudflare-warp.enable = true;
 }
