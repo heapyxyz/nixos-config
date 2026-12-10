@@ -24,6 +24,7 @@
           cursor-theme = desktop.cursor-theme;
           gtk-theme = desktop.gtk-theme;
           icon-theme = desktop.icon-theme;
+          show-battery-percentage = true;
         };
 
         "org/gnome/desktop/peripherals/mouse" = {
