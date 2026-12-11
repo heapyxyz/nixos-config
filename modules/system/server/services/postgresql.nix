@@ -4,9 +4,11 @@
   services.postgresql = {
     enable = true;
     enableTCPIP = true;
-    port = 5432;
     checkConfig = false;
-    settings.hba_file = lib.mkForce config.sops.secrets.postgresql-authentication.path;
+    settings = {
+      port = 5432;
+      hba_file = lib.mkForce config.sops.secrets.postgresql-authentication.path;
+    };
   };
 
   networking.firewall.interfaces."CloudflareWARP".allowedTCPPorts = [ 5432 ];
