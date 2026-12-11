@@ -18,6 +18,7 @@
     git
     gh
     rar
+    screen
     unrar
     unzip
     wget
