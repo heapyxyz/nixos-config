@@ -1,4 +1,9 @@
-{ pkgs, username, ... }:
+{
+  pkgs,
+  username,
+  hostname,
+  ...
+}:
 
 {
   users = {
@@ -9,7 +14,11 @@
       extraGroups = [
         "networkmanager"
         "wheel"
+        "libvirtd" # virtualisation group
       ];
+
+      # enable lingering on home server so docker daemon starts at boot
+      linger = hostname == "home-server";
     };
 
     defaultUserShell = pkgs.zsh;

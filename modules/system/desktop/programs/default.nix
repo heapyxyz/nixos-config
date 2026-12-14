@@ -46,4 +46,6 @@
       DOTNET_ROOT = "${pkgs.dotnet-sdk_10}/share/dotnet";
     };
   };
+
+  programs.virt-manager.enable = true;
 }

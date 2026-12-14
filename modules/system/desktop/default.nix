@@ -9,7 +9,6 @@
     ./gnome.nix
     ./overlays.nix
     ./system.nix
-    ./virtualisation.nix
 
     ../shared
   ];
