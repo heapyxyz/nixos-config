@@ -9,12 +9,6 @@
         "nix-command"
         "flakes"
       ];
-      extra-substituters = [
-        "https://playit-nixos-module.cachix.org"
-      ];
-      extra-trusted-public-keys = [
-        "playit-nixos-module.cachix.org-1:22hBXWXBbd/7o1cOnh+p0hpFUVk9lPdRLX3p5YSfRz4="
-      ];
     };
 
     gc = {

@@ -18,8 +18,6 @@
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    playit-nixos-module.url = "github:pedorich-n/playit-nixos-module";
   };
 
   outputs =
@@ -54,7 +52,6 @@
             inputs.home-manager.nixosModules.default
             inputs.nix-additional.nixosModules.default
             inputs.sops-nix.nixosModules.default
-            inputs.playit-nixos-module.nixosModules.default
           ];
         };
     in
