@@ -9,16 +9,16 @@ let
   rea = pkgs.fetchFromGitHub {
     owner = "morluto";
     repo = "rea";
-    # refactor(mcp): bind Electron tools through shared contracts
-    rev = "d6bcfc10eafa3c0893c7cbd5f3dc6a90359be022";
-    hash = "sha256-BnZ8TvXSei1XdGopEd5ZUXMbBMLzkSaie980jtDNIT8=";
+    # fix(environment): distinguish Unicode fields in queries and write references (#22882)
+    rev = "80e1c0206fe31a941f1cbe76daf0bd9be49215d1";
+    hash = "sha256-l7KtG4SNc5p2d0iFA1dnkbBsSk9/hQQSJCAB5cqtnRc=";
   };
   caveman = pkgs.fetchFromGitHub {
     owner = "JuliusBrussee";
     repo = "caveman";
-    # docs: refresh star history chart (#1537)
-    rev = "9b243662ff98d392bc0a95b865a554583d71be75";
-    hash = "sha256-1X2DjYa4xqO1ZqwxdFjCmaypp0+HYncEpXaut4i9LkE=";
+    # fix(catalog): recheck historical Sonnet price attestations (#1670)
+    rev = "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97";
+    hash = "sha256-Hra/NLY0SHebQ/UtflCmbmQ2+jGlYnNFcRpi0lqNTpE=";
   };
   link = f: config.lib.file.mkOutOfStoreSymlink "${flake-dir}/modules/home/configs/${f}";
 in
