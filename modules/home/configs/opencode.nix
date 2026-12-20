@@ -107,8 +107,8 @@ in
             supportsPromptCacheKey = true;
           };
           models = {
-            "deepseek-v4.1-flash" = {
-              name = "DeepSeek V4.1 Flash";
+            "deepseek-v4.1-flash-1214" = {
+              name = "DeepSeek V4.1 Flash 1214";
               capabilities = {
                 reasoning = {
                   supported = true;
