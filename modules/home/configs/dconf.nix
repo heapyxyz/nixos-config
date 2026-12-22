@@ -222,56 +222,64 @@ in
             ]
           ))
         ];
-        rounded-blur-found = false;
+        rounded-blur-notice-dismissed = true;
       };
 
       "org/gnome/shell/extensions/blur-my-shell/appfolder" = {
         blur-behind-folders = false;
         pipeline = "pipeline_liquid_glass";
+        pipeline-auto-mode = false;
         pipeline-dark = "pipeline_default";
         pipeline-light = "pipeline_default";
       };
 
       "org/gnome/shell/extensions/blur-my-shell/applications" = {
         pipeline = "pipeline_default";
+        pipeline-auto-mode = false;
         pipeline-dark = "pipeline_default";
         pipeline-light = "pipeline_default";
       };
 
       "org/gnome/shell/extensions/blur-my-shell/coverflow-alt-tab" = {
         pipeline = "pipeline_default";
+        pipeline-auto-mode = false;
         pipeline-dark = "pipeline_default";
         pipeline-light = "pipeline_default";
       };
 
       "org/gnome/shell/extensions/blur-my-shell/dash-to-dock" = {
         pipeline = "pipeline_liquid_glass";
+        pipeline-auto-mode = false;
         pipeline-dark = "pipeline_default";
         pipeline-light = "pipeline_default";
-        static-blur = true;
+        static-blur = false;
       };
 
       "org/gnome/shell/extensions/blur-my-shell/lockscreen" = {
         pipeline = "pipeline_default";
+        pipeline-auto-mode = false;
         pipeline-dark = "pipeline_default";
         pipeline-light = "pipeline_default";
       };
 
       "org/gnome/shell/extensions/blur-my-shell/overview" = {
         pipeline = "pipeline_default";
+        pipeline-auto-mode = false;
         pipeline-dark = "pipeline_default";
         pipeline-light = "pipeline_default";
       };
 
       "org/gnome/shell/extensions/blur-my-shell/panel" = {
         pipeline = "pipeline_default";
+        pipeline-auto-mode = false;
         pipeline-dark = "pipeline_default";
         pipeline-light = "pipeline_default";
-        static-blur = true;
+        static-blur = false;
       };
 
       "org/gnome/shell/extensions/blur-my-shell/popup" = {
         blur-behind-dialogs = false;
+        override-corner-radii = true;
         screenshot-corner-radius = mkInt32 36;
         pipeline = "pipeline_liquid_glass";
         pipeline-auto-mode = false;
@@ -281,12 +289,14 @@ in
 
       "org/gnome/shell/extensions/blur-my-shell/screenshot" = {
         pipeline = "pipeline_default";
+        pipeline-auto-mode = false;
         pipeline-dark = "pipeline_default";
         pipeline-light = "pipeline_default";
       };
 
       "org/gnome/shell/extensions/blur-my-shell/window-list" = {
         pipeline = "pipeline_default";
+        pipeline-auto-mode = false;
         pipeline-dark = "pipeline_default";
         pipeline-light = "pipeline_default";
       };
