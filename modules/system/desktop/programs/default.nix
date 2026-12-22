@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./lapras-client.nix
     ./obs-studio.nix
     ./steam.nix
   ];
