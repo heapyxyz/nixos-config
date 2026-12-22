@@ -5,6 +5,7 @@
     ./lapras-client.nix
     ./obs-studio.nix
     ./steam.nix
+    ./zyme.nix
   ];
 
   environment = {
