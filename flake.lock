@@ -27,11 +27,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797979739,
-        "narHash": "sha256-vWNYt1N+bDyPXmTDbR3iaN/iAvHD05erL304lmVFGYM=",
+        "lastModified": 1798211327,
+        "narHash": "sha256-UdLNhhdvZUjvzHu/y2RQMslxOLckkWCOcZxsugjDCCQ=",
         "owner": "heapyxyz",
         "repo": "nix-additional",
-        "rev": "2856340253e0345caf237e07e468e32933ac160b",
+        "rev": "27b65266831bebd6092064fda44ea5fe1ad12f66",
         "type": "github"
       },
       "original": {
